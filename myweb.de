@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spiele & Entwicklung</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background: #f5f5f5;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        h1 {
+            margin-top: 50px;
+        }
+
+        .link-container {
+            margin-top: 40px;
+        }
+
+        a {
+            display: inline-block;
+            text-decoration: none;
+            background: #F0F0F0;
+            color: white;
+            padding: 15px 25px;
+            border-radius: 8px;
+            margin: 10px;
+            font-size: 18px;
+            transition: background 0.3s ease;
+        }
+
+        a:hover {
+            background: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <h1>Willkommen!</h1>
+    <p>Hier findest du Links zu coolen Spielen und einer Game-Engine:</p>
+
+    <div class="link-container">
+        <p>Hier kannst du spiele spielen </p>
+        <a href="https://poki.com/de" target="_blank">🎮 Poki Games</a>
+        <p>und hier games erstellen</p>
+        <a href="https://gdevelop.io/de-de" target="_blank">🧩 GDevelop</a>
+    </div>
+</body>
+</html>
